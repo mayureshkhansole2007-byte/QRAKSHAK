@@ -1,0 +1,13 @@
+.demo-wrap { max-width: 760px; padding-block: 28px 64px; }
+.demo-back { display: inline-block; margin-bottom: 18px; color: var(--accent); }
+.demo-panel { padding: clamp(22px, 5vw, 46px); border: 1px solid var(--border); border-radius: 16px; background: var(--panel); box-shadow: 0 12px 40px var(--shadow); }
+.demo-panel h1 { margin: 6px 0 12px; font-size: clamp(1.8rem, 4vw, 2.5rem); }
+.demo-label { color: var(--accent); font-weight: 700; }
+.demo-warning { margin: 22px 0; padding: 14px 16px; border: 1px solid var(--amber); border-radius: 9px; background: var(--warning); }
+#demo-form { display: grid; gap: 9px; max-width: 440px; }
+#demo-form input { padding: 11px 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--canvas); }
+#demo-form label:not(:first-child) { margin-top: 8px; }
+.demo-submit { margin-top: 12px; padding: 11px 16px; border: 0; border-radius: 8px; color: var(--onbutton); background: var(--button); font-weight: 700; cursor: pointer; }
+.demo-status { margin-top: 22px; padding: 14px; border-radius: 9px; background: var(--tint); }
+.demo-events { display: grid; gap: 9px; padding-left: 24px; }
+.demo-events li { padding: 9px 12px; border-left: 3px solid var(--accent); background: var(--wash); }

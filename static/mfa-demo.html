@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>QRakshak · MFA fatigue simulation</title>
+    <link rel="stylesheet" href="/static/font.css" />
+    <link rel="stylesheet" href="/static/styles.css?v=5" />
+    <link rel="stylesheet" href="/static/mfa-demo.css" />
+    <script src="/static/mfa-demo.js" defer></script>
+  </head>
+  <body>
+    <main class="wrap demo-wrap">
+      <a class="demo-back" href="/">← Back to QRakshak</a>
+      <section class="demo-panel">
+        <p class="demo-label">QRakshak security demonstration · simulated only</p>
+        <h1>Northstar Account verification</h1>
+        <p>This fictional page demonstrates how an unexpected verification request can create pressure.</p>
+        <div class="demo-warning" role="note">
+          Use dummy demonstration values only. Values stay in this browser, are never sent, and are cleared after the interaction.
+          No account or authentication service is connected.
+        </div>
+        <form id="demo-form" autocomplete="off">
+          <label for="demo-user">Demonstration username</label>
+          <input id="demo-user" name="demo-user" value="asha-demo" autocomplete="off" />
+          <label for="demo-password">Dummy password</label>
+          <input id="demo-password" name="demo-password" type="password" value="demo-only" autocomplete="new-password" />
+          <button class="demo-submit" type="button">Continue simulation</button>
+        </form>
+        <section id="demo-status" class="demo-status" aria-live="polite" hidden></section>
+        <ol id="demo-events" class="demo-events" aria-live="polite"></ol>
+      </section>
+    </main>
+  </body>
+</html>
